@@ -1,3 +1,1 @@
-# python-project-2
-
-Automated repository creation.
+# async-web-scraper\n\nAn asynchronous web scraper boilerplate leveraging asyncio to rapidly crawl website data concurrently without blocking.\n
